@@ -1,0 +1,84 @@
+{
+  "model": "outputs\\rubert",
+  "device": "cuda",
+  "challenge_records": 41,
+  "positive_records": 31,
+  "negative_records": 10,
+  "strict_entity_metrics": {
+    "tp": 180,
+    "fp": 92,
+    "fn": 68,
+    "micro_precision": 0.6617647058823529,
+    "micro_recall": 0.7258064516129032,
+    "micro_f1": 0.6923076923076922,
+    "macro_f1": 0.6842768896585248,
+    "per_class": {
+      "ИМЯ": {
+        "tp": 25,
+        "fp": 13,
+        "fn": 6,
+        "precision": 0.6578947368421053,
+        "recall": 0.8064516129032258,
+        "f1": 0.7246376811594202
+      },
+      "ДАТА": {
+        "tp": 7,
+        "fp": 12,
+        "fn": 24,
+        "precision": 0.3684210526315789,
+        "recall": 0.22580645161290322,
+        "f1": 0.28
+      },
+      "ТЕЛЕФОН": {
+        "tp": 31,
+        "fp": 24,
+        "fn": 0,
+        "precision": 0.5636363636363636,
+        "recall": 1.0,
+        "f1": 0.7209302325581396
+      },
+      "ПОЧТА": {
+        "tp": 27,
+        "fp": 4,
+        "fn": 4,
+        "precision": 0.8709677419354839,
+        "recall": 0.8709677419354839,
+        "f1": 0.8709677419354839
+      },
+      "ИДЕНТИФИКАТОР": {
+        "tp": 19,
+        "fp": 18,
+        "fn": 12,
+        "precision": 0.5135135135135135,
+        "recall": 0.6129032258064516,
+        "f1": 0.5588235294117647
+      },
+      "МЕСТО": {
+        "tp": 26,
+        "fp": 2,
+        "fn": 5,
+        "precision": 0.9285714285714286,
+        "recall": 0.8387096774193549,
+        "f1": 0.8813559322033899
+      },
+      "ОРГАНИЗАЦИЯ": {
+        "tp": 14,
+        "fp": 19,
+        "fn": 17,
+        "precision": 0.42424242424242425,
+        "recall": 0.45161290322580644,
+        "f1": 0.4375
+      },
+      "ВОЗРАСТ": {
+        "tp": 31,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "error_count": 31,
+  "note": "Synthetic challenge set; exploratory stress test, not a substitute for real-world validation."
+}
